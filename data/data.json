@@ -1,0 +1,242 @@
+[
+  {
+    "id": "1",
+    "title": "Tavernes de la Valldigna",
+    "image": "/valencia/1.png",
+    "price": "100000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "1",
+    "meters": "79"
+  },
+  {
+    "id": "2",
+    "title": "Apartamento en Casinos",
+    "image": "/valencia/2.png",
+    "price": "97000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "2",
+    "meters": "72"
+  },
+  {
+    "id": "3",
+    "title": "Piso en Enguera",
+    "image": "/valencia/3.png",
+    "price": "60000",
+    "city": "Valencia",
+    "beds": "2",
+    "baths": "1",
+    "meters": "77"
+  },
+  {
+    "id": "4",
+    "title": "Simat de la Valldigna",
+    "image": "/valencia/4.png",
+    "price": "95000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "1",
+    "meters": "206"
+  },
+  {
+    "id": "5",
+    "title": "Sant Josep Ontinyent",
+    "image": "/valencia/5.png",
+    "price": "135000",
+    "city": "Valencia",
+    "beds": "4",
+    "baths": "2",
+    "meters": "127"
+  },
+  {
+    "id": "6",
+    "title": "Puerto de Sagunto",
+    "image": "/valencia/6.png",
+    "price": "135000",
+    "city": "Valencia",
+    "beds": "2",
+    "baths": "1",
+    "meters": "57"
+  },
+  {
+    "id": "7",
+    "title": "Albuixarres",
+    "image": "/valencia/7.png",
+    "price": "130000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "1",
+    "meters": "71"
+  },
+  {
+    "id": "8",
+    "title": "Canet D'En Berenguer",
+    "image": "/valencia/8.png",
+    "price": "149900",
+    "city": "Valencia",
+    "beds": "2",
+    "baths": "1",
+    "meters": "102"
+  },
+  {
+    "id": "9",
+    "title": "Atico Silla",
+    "image": "/valencia/9.png",
+    "price": "188000",
+    "city": "Valencia",
+    "beds": "2",
+    "baths": "2",
+    "meters": "99"
+  },
+  {
+    "id": "10",
+    "title": "Piso Cullera",
+    "image": "/valencia/10.png",
+    "price": "175000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "1",
+    "meters": "95"
+  },
+  {
+    "id": "11",
+    "title": "Paiporta",
+    "image": "/valencia/11.png",
+    "price": "180000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "1",
+    "meters": "70"
+  },
+  {
+    "id": "12",
+    "title": "Chalet en Pedralba",
+    "image": "/valencia/12.png",
+    "price": "199000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "2",
+    "meters": "144"
+  },
+  {
+    "id": "13",
+    "title": "El Cabanyal",
+    "image": "/valencia/13.png",
+    "price": "235000",
+    "city": "Valencia",
+    "beds": "1",
+    "baths": "1",
+    "meters": "43"
+  },
+  {
+    "id": "14",
+    "title": "El Carme, Valencia",
+    "image": "/valencia/14.png",
+    "price": "230000",
+    "city": "Valencia",
+    "beds": "1",
+    "baths": "1",
+    "meters": "47"
+  },
+  {
+    "id": "15",
+    "title": "Avenida del Cid, 72",
+    "image": "/valencia/15.png",
+    "price": "230000",
+    "city": "Valencia",
+    "beds": "4",
+    "baths": "2",
+    "meters": "90"
+  },
+  {
+    "id": "16",
+    "title": "Playa de Gandia",
+    "image": "/valencia/16.png",
+    "price": "245000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "2",
+    "meters": "102"
+  },
+  {
+    "id": "17",
+    "title": "Nou Benicalap",
+    "image": "/valencia/17.png",
+    "price": "265000",
+    "city": "Valencia",
+    "beds": "2",
+    "baths": "2",
+    "meters": "60"
+  },
+  {
+    "id": "18",
+    "title": "El Pilar",
+    "image": "/valencia/18.png",
+    "price": "255000",
+    "city": "Valencia",
+    "beds": "1",
+    "baths": "1",
+    "meters": "68"
+  },
+  {
+    "id": "19",
+    "title": "Calicanto",
+    "image": "/valencia/19.png",
+    "price": "270000",
+    "city": "Valencia",
+    "beds": "6",
+    "baths": "4",
+    "meters": "118"
+  },
+  {
+    "id": "20",
+    "title": "La Pobla de Vallbona",
+    "image": "/valencia/20.png",
+    "price": "280000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "2",
+    "meters": "148"
+  },
+  {
+    "id": "21",
+    "title": "Daimus",
+    "image": "/valencia/21.png",
+    "price": "350000",
+    "city": "Valencia",
+    "beds": "4",
+    "baths": "3",
+    "meters": "130"
+  },
+  {
+    "id": "22",
+    "title": "Vara de Quart",
+    "image": "/valencia/22.png",
+    "price": "395000",
+    "city": "Valencia",
+    "beds": "2",
+    "baths": "2",
+    "meters": "174"
+  },
+  {
+    "id": "23",
+    "title": "Playa de Gandia",
+    "image": "/valencia/23.png",
+    "price": "390000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "2",
+    "meters": "120"
+  },
+  {
+    "id": "24",
+    "title": "Gandia",
+    "image": "/valencia/24.png",
+    "price": "340000",
+    "city": "Valencia",
+    "beds": "3",
+    "baths": "2",
+    "meters": "139"
+  }
+]

@@ -245,9 +245,43 @@ const MortgageForm = () => {
 
           </div></div>
         <div className="w-full lg:w-7/12">
-          {calculation && <>
-            <Result calculation={calculation} currentSavings={form.getValues("currentSavings")} /> <Recommended maxPrice={calculation.maxAffordablePropertyPrice} />
-          </>}
+          {calculation ? (
+            <>
+              <Result calculation={calculation} currentSavings={form.getValues("currentSavings")} /> 
+              <Recommended maxPrice={calculation.maxAffordablePropertyPrice} />
+            </>
+          ) : (
+            <div className="bg-white border-3 border-gray-800 p-6 md:p-8">
+              <div className="text-center">
+                <div className="text-6xl mb-6">📊</div>
+                <h3 className="text-xl md:text-2xl font-bold text-gray-800 mb-3 uppercase">
+                  Tus resultados aparecerán aquí
+                </h3>
+                <p className="text-gray-600 mb-6 text-sm md:text-base">
+                  Completa el formulario de la izquierda para obtener un análisis detallado 
+                  de tu capacidad hipotecaria y ver propiedades recomendadas según tu perfil.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-500">
+                  <div className="flex items-center gap-2">
+                    <span className="text-teal-600">✓</span>
+                    <span>Máximo valor de hipoteca</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-teal-600">✓</span>
+                    <span>Ahorros necesarios</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-teal-600">✓</span>
+                    <span>Cuota mensual estimada</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-teal-600">✓</span>
+                    <span>Propiedades recomendadas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
 
         </div>
       </div >

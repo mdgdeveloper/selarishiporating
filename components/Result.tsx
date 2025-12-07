@@ -1,6 +1,9 @@
 import { convertToMoney } from "@/lib/utils";
 import { ResultData } from "@/types/data"
-import { CircleCheck, CircleX } from "lucide-react"
+import { CircleCheck, CircleX, ExternalLink } from "lucide-react"
+import { useState } from "react";
+import { Button } from "./ui/button";
+import LeadModal from "./LeadModal";
 
 type Props = {
   calculation: ResultData;
@@ -8,6 +11,15 @@ type Props = {
 }
 
 const Result = ({ calculation, currentSavings }: Props) => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const handleOpenModal = () => {
+    setIsModalOpen(true);
+  };
+
+  const handleCloseModal = () => {
+    setIsModalOpen(false);
+  };
 
   // Calculate Risk Color (red, yellow, green)
   const riskColor = () => {
@@ -77,7 +89,29 @@ const Result = ({ calculation, currentSavings }: Props) => {
             }).format(calculation.debtRatio * 100)}%</div>
           </div>
         </div>
+
+        {/* Lead Generation Button */}
+        <div className="mt-6 p-4 bg-teal-50 border-2 border-teal-200 rounded-lg">
+          <div className="text-center">
+            <h4 className="text-lg font-bold text-teal-700 mb-2">¿Te gustan estos resultados?</h4>
+            <p className="text-sm text-teal-600 mb-4">
+              Nuestros expertos pueden ayudarte a conseguir estas condiciones y más
+            </p>
+            <Button
+              onClick={handleOpenModal}
+              className="bg-teal-600 hover:bg-teal-700 text-white rounded-none uppercase font-semibold py-3 px-6 flex items-center gap-2 mx-auto"
+            >
+              <ExternalLink size={18} />
+              Solicitar asesoramiento gratuito
+            </Button>
+          </div>
+        </div>
       </div>
+
+      <LeadModal
+        isOpen={isModalOpen}
+        onClose={handleCloseModal}
+      />
     </div>
   )
 }

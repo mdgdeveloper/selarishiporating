@@ -1,4 +1,5 @@
 "use client";
+import { useEffect } from "react";
 import { ExternalLink, X, Zap, Shield, Clock, Award } from "lucide-react";
 import { Button } from "./ui/button";
 
@@ -8,6 +9,21 @@ type Props = {
 };
 
 const LeadModal = ({ isOpen, onClose }: Props) => {
+  useEffect(() => {
+    if (isOpen) {
+      // Block scroll
+      document.body.style.overflow = 'hidden';
+    } else {
+      // Restore scroll
+      document.body.style.overflow = 'unset';
+    }
+
+    // Cleanup function to restore scroll when component unmounts
+    return () => {
+      document.body.style.overflow = 'unset';
+    };
+  }, [isOpen]);
+
   const handleRedirect = () => {
     window.open('https://selaris.es/hipoteca', '_blank');
     onClose();
@@ -36,8 +52,8 @@ const LeadModal = ({ isOpen, onClose }: Props) => {
         <div className="p-6">
           <div className="text-center mb-6">
             <div className="text-4xl mb-4">🏡</div>
-            <h3 className="text-2xl font-bold text-gray-800 mb-2">¿Te interesa esta propiedad?</h3>
-            <p className="text-gray-600">
+            <h3 className="text-xl font-bold text-gray-800 mb-2">¿Te interesa una hipoteca?</h3>
+            <p className="text-gray-600 text-sm leading-tight">
               Nuestros expertos en hipotecas te ayudarán a conseguir la mejor financiación
               para hacer realidad tu sueño de tener casa propia.
             </p>
@@ -67,17 +83,17 @@ const LeadModal = ({ isOpen, onClose }: Props) => {
           <div className="bg-gray-50 p-4 rounded-lg border-2 border-teal-100 mb-6">
             <h4 className="font-bold text-teal-600 mb-2">✨ ¡Oferta especial!</h4>
             <p className="text-sm text-gray-700 mb-3">
-              Consulta gratuita con nuestros expertos. Descubre cuánto puedes permitirte
+              Consulta con nuestros expertos. Descubre cuánto puedes permitirte
               y encuentra las mejores condiciones del mercado.
             </p>
           </div>
 
           <Button
             onClick={handleRedirect}
-            className="w-full bg-teal-600 hover:bg-teal-700 text-white rounded-none uppercase font-semibold py-4 flex items-center justify-center gap-2"
+            className="w-full bg-teal-600 hover:bg-teal-700 text-white rounded-none uppercase font-semibold py-4 flex items-center justify-center gap-2 cursor-pointer"
           >
             <ExternalLink size={20} />
-            Solicitar consulta gratuita
+            Solicitar consulta
           </Button>
         </div>
 

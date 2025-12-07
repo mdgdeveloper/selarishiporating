@@ -102,7 +102,7 @@ const Result = ({ calculation, currentSavings }: Props) => {
               className="bg-teal-600 hover:bg-teal-700 text-white rounded-none uppercase font-semibold py-3 px-6 flex items-center gap-2 mx-auto"
             >
               <ExternalLink size={18} />
-              Solicitar asesoramiento gratuito
+              Solicitar asesoramiento
             </Button>
           </div>
         </div>

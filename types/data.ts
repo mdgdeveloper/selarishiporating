@@ -13,8 +13,18 @@ export type InputData = {
 
 export type ResultData = {
   maxAffordablePropertyPrice: number;
+  maxLoanAmount: number;
+  requiredDownPayment: number;
+  closingCosts: number;
+  totalCashNeeded: number;
   savingsNeeded: number;
   monthlyMortgagePayment: number;
-  debtRatio: number;
+  currentDebtRatio: number;
+  debtToIncomeRatio: number;
+  currentSavings: number;
+  canAffordThisPrice: boolean;
+  cashLeftAfterPurchase: number;
+  remainingEmergencyFund: number;
+  maxAffordablePriceWithCurrentSavings: number;
   financialRiskLevel: "Low" | "Moderate" | "High";
 }
